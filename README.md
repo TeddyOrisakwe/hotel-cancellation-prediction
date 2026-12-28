@@ -75,4 +75,4 @@ The course data is not included, so the workflow can be read but not run without
 
 Nirvânia Mendes, Helder Lopes and Chikereuba Edward (Teddy) Orisakwe.
 
-**My part:** I built the KNIME workflow that cleaned the data, then trained and compared the three models. I wrote the report with my teammates.
+**My part:** I built the KNIME workflow: cleaning the data, training and comparing the three models, and scoring the new bookings. I wrote the report with my teammates.
